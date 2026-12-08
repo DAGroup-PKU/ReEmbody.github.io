@@ -6,7 +6,7 @@ Static GitHub Pages site for **ReEmbody: Cross-Embodiment Data Reuse for Real-Wo
 
 Commit the contents of this folder to `DAGroup-PKU/ReEmbody.github.io`. In repository **Settings → Pages**, set the source to **Deploy from a branch**, select **main** and **/(root)**, then save.
 
-- Add the arXiv paper button once the public arXiv URL is posted.
+- The paper buttons link to `https://arxiv.org/abs/2612.11007` and `https://huggingface.co/papers/2612.11007`.
 - The repository button links to `https://github.com/DAGroup-PKU/ReEmbody`.
 
 ## Structure & Assets
